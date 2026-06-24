@@ -18,4 +18,9 @@ public class Item {
     public String getType(){
         return type;
     }
+
+    @Override
+    public String toString(){
+        return "Item: " + name + ", Quantity: " + quantity + ", Type: " + type;
+    }
 }

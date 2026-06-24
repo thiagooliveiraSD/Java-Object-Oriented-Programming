@@ -4,7 +4,7 @@ public class Main {
 
         Inventory inventory = new Inventory();
 
-        Weapon Katana = new Weapon("Sword", 2, "Katana", 1000);
+        Weapon Katana = new Weapon("Sword", 2, "melee", 85);
         Fruit Fuji = new Fruit("Apple",20, "Fuji");
 
         inventory.addItem(Katana);

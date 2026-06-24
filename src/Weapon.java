@@ -10,4 +10,9 @@ public class Weapon extends Item{
         return damage;
     }
 
+    @Override
+    public String toString(){
+        return "Weapon: " + getName() + ", Quantity: " + getQuantity() + ", Damage: " + getDamage() + ", Type: " + getType();
+    }
+
 }

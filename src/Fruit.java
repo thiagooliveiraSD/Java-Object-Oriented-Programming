@@ -4,4 +4,9 @@ public class Fruit extends Item {
         super(name, quantity, type);
     }
 
+    @Override
+    public String toString(){
+        return "Fruit: " + getName() + ", Quantity: " + getQuantity() + ", Type: " + getType();
+    }
+
 }
